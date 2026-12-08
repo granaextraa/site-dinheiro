@@ -1,0 +1,130 @@
+╔════════════════════════════════════════════════════════════════╗
+║          🚀 SITE ECONOMIZEBR - GUIA RÁPIDO DO TERMUX            ║
+╚════════════════════════════════════════════════════════════════╝
+
+⏱️  TEMPO TOTAL: 10 MINUTOS
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📝 PASSO 1: CRIAR TOKEN NO GITHUB (2 min)
+
+   1. Abra: https://github.com/settings/tokens/new
+   2. Token name: "termux-token"
+   3. Marque: ✅ repo
+   4. Clique: "Generate token"
+   5. COPIE o token (vai parecer: ghp_abc123...)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 PASSO 2: CRIAR REPOSITÓRIO (2 min)
+
+   1. Abra: https://github.com/new
+   2. Repository name: site-dinheiro
+   3. ✅ Marque "Public"
+   4. Clique: "Create repository"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⌨️  PASSO 3: TERMUX - CONFIGURE GIT (2 min)
+
+   Cole no Termux, um de cada vez:
+
+   git config user.name "Seu Nome"
+
+   git config user.email "seu-email@gmail.com"
+
+   git branch -M main
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔗 PASSO 4: TERMUX - CONECTE AO GITHUB (1 min)
+
+   Cole no Termux (troque SEU_USUARIO pelo seu usuário):
+
+   git remote add origin https://github.com/SEU_USUARIO/site-dinheiro.git
+
+   EXEMPLO:
+   git remote add origin https://github.com/joao123/site-dinheiro.git
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📤 PASSO 5: TERMUX - ENVIE OS ARQUIVOS (2 min)
+
+   Cole no Termux:
+
+   git push -u origin main
+
+   Vai pedir:
+   - Username: Seu usuário do GitHub
+   - Password: Cole o TOKEN que você copiou (Passo 1)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚙️  PASSO 6: ATIVAR GITHUB PAGES (1 min)
+
+   1. Abra: https://github.com/SEU_USUARIO/site-dinheiro
+   2. Settings (engrenagem)
+   3. Pages (esquerda)
+   4. Source: "Deploy from a branch"
+   5. Branch: "main"
+   6. Folder: "/ (root)"
+   7. Clique: "Save"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎉 PRONTO! SEU SITE ESTÁ ONLINE!
+
+   Aguarde 2-3 minutos e acesse:
+
+   https://SEU_USUARIO.github.io/site-dinheiro
+
+   EXEMPLO:
+   https://joao123.github.io/site-dinheiro
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📱 TESTE NO CELULAR
+
+   Abra o link acima no navegador do seu celular.
+   Veja seu site funcionando 100%!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 DOCUMENTAÇÃO COMPLETA
+
+   - TERMUX_GUIDE.md        → Guia detalhado (Passo a Passo)
+   - QUICK_START.md         → Guia rápido (Resumo)
+   - GITHUB_PAGES_SETUP.md  → Guia técnico (Avançado)
+   - README.md              → Info do projeto
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ CHECKLIST
+
+   ☐ Criei o token no GitHub (Passo 1)
+   ☐ Criei o repositório (Passo 2)
+   ☐ Configurei git (Passo 3)
+   ☐ Conectei ao GitHub (Passo 4)
+   ☐ Enviei os arquivos (Passo 5)
+   ☐ Ativei GitHub Pages (Passo 6)
+   ☐ Meu site está online! 🎉
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❓ DÚVIDAS?
+
+   "Authentication failed" → Use o TOKEN (não a senha)
+   "Site não aparece" → Espere 3-5 minutos
+   "Erro no git push" → Verifique sua internet
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 PRÓXIMOS PASSOS
+
+   1. Compartilhe seu site!
+   2. Adicione seus links de afiliado
+   3. Comece a monetizar
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Parabéns! Seu site está no ar! 🚀
