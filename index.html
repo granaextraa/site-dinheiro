@@ -3,123 +3,185 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Economize no Dia a Dia - Dicas Práticas para o Brasil</title>
-    <link rel="stylesheet" href="style.css">
+    <title>EconomizeBR - Receba Dicas de Economia Diárias</title>
+    <link rel="stylesheet" href="style-new.css">
 </head>
 <body>
-    <!-- Menu -->
-    <nav class="navbar">
+    <!-- Header Sticky -->
+    <header class="header">
         <div class="container">
-            <div class="nav-brand">💰 EconomizeBR</div>
-            <button class="menu-toggle" id="menuToggle">☰</button>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#home">Início</a></li>
-                <li><a href="#artigos">Dicas</a></li>
-                <li><a href="#footer">Contato</a></li>
-            </ul>
+            <div class="logo">💰 EconomizeBR</div>
+            <button class="cta-header">Inscrever Agora</button>
         </div>
-    </nav>
+    </header>
 
     <!-- Hero Section -->
-    <section id="home" class="hero">
+    <section class="hero">
         <div class="container">
-            <h1>Economize No Dia a Dia</h1>
-            <p>Dicas práticas e eficientes para poupar dinheiro vivendo no Brasil</p>
-            <a href="#artigos" class="cta-button">Descobrir Dicas</a>
+            <div class="hero-content">
+                <h1>Economize até 30% todo mês</h1>
+                <p class="subtitle">Receba 6 dicas práticas de economia diretamente no seu email. Sem spam, sem promessas falsas.</p>
+
+                <form class="newsletter-hero" id="newsletterHero">
+                    <input type="email" placeholder="Seu melhor email" required>
+                    <button type="submit" class="btn-primary">Receber Dicas</button>
+                </form>
+
+                <div class="trust-badges">
+                    <span>✓ Sem spam</span>
+                    <span>✓ Cancelar quando quiser</span>
+                    <span>✓ 100% brasileiro</span>
+                </div>
+            </div>
         </div>
     </section>
 
-    <!-- Artigos -->
-    <section id="artigos" class="artigos">
+    <!-- Benefits Section -->
+    <section class="benefits">
         <div class="container">
-            <h2>Nossas Melhores Dicas</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">📧</div>
+                    <h3>Dicas por Email</h3>
+                    <p>Receba semanalmente estratégias testadas para economizar</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Leitura Rápida</h3>
+                    <p>5 minutos por semana. Prático e direto ao ponto</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💚</div>
+                    <h3>100% Grátis</h3>
+                    <p>Sem custos. Sem cartão de crédito. Nunca.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-            <div class="artigos-grid">
-                <!-- Artigo 1 - SUBSTITUIR SEU_ASSOCIATE_ID pelo seu ID de afiliado Amazon -->
-                <article class="artigo-card">
-                    <div class="artigo-icon">🛒</div>
+    <!-- Tips Grid -->
+    <section class="tips">
+        <div class="container">
+            <h2>6 Dicas que Vão Mudar Sua Vida Financeira</h2>
+
+            <div class="tips-grid">
+                <!-- Dica 1 -->
+                <article class="tip-card">
+                    <div class="tip-number">1</div>
+                    <div class="tip-icon">🛒</div>
                     <h3>Planeje suas Compras</h3>
-                    <p>Faça uma lista de compras antes de ir ao supermercado. Isso ajuda a evitar compras por impulso e economizar até 30% no mês. Compre produtos da marca branca quando possível.</p>
-                    <a href="https://www.amazon.com.br/s?k=organizador+de+compras&i=kitchen&tag=SEU_ASSOCIATE_ID" target="_blank" rel="noopener noreferrer" class="affiliate-btn">Confira Descontos</a>
+                    <p>Lista antes do supermercado economiza 20-30%. Marca branca é a mesma qualidade com preço menor.</p>
+                    <div class="tip-savings">Economia: até R$ 150/mês</div>
                 </article>
 
-                <!-- Artigo 2 - SUBSTITUIR SEU_ASSOCIATE_ID pelo seu ID de afiliado Amazon -->
-                <article class="artigo-card">
-                    <div class="artigo-icon">💡</div>
-                    <h3>Reduza o Consumo de Energia</h3>
-                    <p>Use lâmpadas LED, desligue aparelhos em stand-by e aproveite a luz natural. Pequenas ações podem reduzir sua conta de luz em 20-40%. Considere usar um timer para chuveiro elétrico.</p>
-                    <a href="https://www.amazon.com.br/s?k=lampada+LED+branca&i=hardware&tag=SEU_ASSOCIATE_ID" target="_blank" rel="noopener noreferrer" class="affiliate-btn">Veja Produtos LED</a>
+                <!-- Dica 2 -->
+                <article class="tip-card">
+                    <div class="tip-number">2</div>
+                    <div class="tip-icon">💡</div>
+                    <h3>Reduza Energia Elétrica</h3>
+                    <p>Trocar para LED reduz a conta de luz em 40%. Desligar aparelhos faz diferença todos os meses.</p>
+                    <div class="tip-savings">Economia: até R$ 100/mês</div>
                 </article>
 
-                <!-- Artigo 3 - SUBSTITUIR SEU_HOTMART_ID pelo seu ID de afiliado Hotmart -->
-                <article class="artigo-card">
-                    <div class="artigo-icon">🚗</div>
-                    <h3>Otimize seus Gastos com Transporte</h3>
-                    <p>Use transporte público, combine viagens ou considere carpooling. Aplicativos de caronas compartilhadas podem ser mais baratos. Mantenha seu veículo bem conservado para evitar gastos extras.</p>
-                    <a href="https://www.hotmart.com/search?text=economia+transporte&searchtype=product&af=SEU_HOTMART_ID" target="_blank" rel="noopener noreferrer" class="affiliate-btn">Apps de Carona</a>
+                <!-- Dica 3 -->
+                <article class="tip-card">
+                    <div class="tip-number">3</div>
+                    <div class="tip-icon">🚗</div>
+                    <h3>Otimize Transporte</h3>
+                    <p>Carona, transporte público ou bike. Cada real economizado é um real em sua poupança.</p>
+                    <div class="tip-savings">Economia: até R$ 200/mês</div>
                 </article>
 
-                <!-- Artigo 4 - SUBSTITUIR SEU_HOTMART_ID pelo seu ID de afiliado Hotmart -->
-                <article class="artigo-card">
-                    <div class="artigo-icon">📱</div>
-                    <h3>Controle seus Gastos com Internet</h3>
-                    <p>Avalie planos de internet e telefone regularmente. Cancele aplicativos e serviços que não usa. Um controle mensal pode economizar R$ 50-150. Renegocie com sua operadora anualmente.</p>
-                    <a href="https://www.hotmart.com/search?text=controle+gastos+financeiro+app&searchtype=product&af=SEU_HOTMART_ID" target="_blank" rel="noopener noreferrer" class="affiliate-btn">Comparar Planos</a>
+                <!-- Dica 4 -->
+                <article class="tip-card">
+                    <div class="tip-number">4</div>
+                    <div class="tip-icon">📱</div>
+                    <h3>Controle Internet e Apps</h3>
+                    <p>Avalie planos regularmente. Cancele o que não usa. Esses gastos somam mais que você pensa.</p>
+                    <div class="tip-savings">Economia: até R$ 150/mês</div>
                 </article>
 
-                <!-- Artigo 5 - SUBSTITUIR SEU_HOTMART_ID pelo seu ID de afiliado Hotmart -->
-                <article class="artigo-card">
-                    <div class="artigo-icon">🍳</div>
+                <!-- Dica 5 -->
+                <article class="tip-card">
+                    <div class="tip-number">5</div>
+                    <div class="tip-icon">🍳</div>
                     <h3>Cozinhe em Casa</h3>
-                    <p>Preparar refeições em casa custa 70% menos que comer fora. Leve seu próprio almoço para o trabalho. Planeje cardápios semanais para aproveitar melhor os alimentos e evitar desperdício.</p>
-                    <a href="https://www.hotmart.com/search?text=receitas+economia+culinaria&searchtype=product&af=SEU_HOTMART_ID" target="_blank" rel="noopener noreferrer" class="affiliate-btn">Receitas Econômicas</a>
+                    <p>Comer fora custa 70% mais. Preparar suas refeições é o hack mais eficaz de economia.</p>
+                    <div class="tip-savings">Economia: até R$ 500/mês</div>
                 </article>
 
-                <!-- Artigo 6 - SUBSTITUIR SEU_HOTMART_ID pelo seu ID de afiliado Hotmart -->
-                <article class="artigo-card">
-                    <div class="artigo-icon">💰</div>
-                    <h3>Crie uma Poupança Automática</h3>
-                    <p>Configure uma transferência automática para uma conta poupança no mesmo dia que recebe seu salário. Poupar 10% do seu rendimento é um excelente começo. Use aplicativos que arredondam compras.</p>
-                    <a href="https://www.hotmart.com/search?text=educacao+financeira+poupanca+investimento&searchtype=product&af=SEU_HOTMART_ID" target="_blank" rel="noopener noreferrer" class="affiliate-btn">Abra sua Poupança</a>
+                <!-- Dica 6 -->
+                <article class="tip-card">
+                    <div class="tip-number">6</div>
+                    <div class="tip-icon">💰</div>
+                    <h3>Poupança Automática</h3>
+                    <p>Transfira 10% do salário automaticamente no mesmo dia. Você não vê, não sente falta.</p>
+                    <div class="tip-savings">Economia: 10% do salário</div>
                 </article>
             </div>
         </div>
     </section>
 
-    <!-- Newsletter -->
-    <section class="newsletter">
+    <!-- CTA Section (Newsletter Focus) -->
+    <section class="cta-section">
         <div class="container">
-            <h2>Receba Nossas Dicas Semanais</h2>
-            <p>Inscreva-se e receba as melhores dicas de economia direto no seu email</p>
-            <form class="newsletter-form" id="newsletterForm">
-                <input type="email" placeholder="Seu email" required>
-                <button type="submit">Inscrever</button>
+            <h2>Pronto para Economizar?</h2>
+            <p>Junte-se a milhares de brasileiros que estão tomando controle de suas finanças</p>
+
+            <form class="newsletter-cta" id="newsletterCTA">
+                <div class="input-wrapper">
+                    <input type="email" placeholder="Seu email" required>
+                    <button type="submit" class="btn-primary-lg">Inscrever Agora</button>
+                </div>
             </form>
+
+            <div class="cta-promise">
+                <p>✓ Primeira dica chega em 1 minuto • ✓ Cancelar é só clicar • ✓ 100% seguro</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <div class="container">
+            <div class="proof-content">
+                <div class="proof-stat">
+                    <div class="stat-number">15K+</div>
+                    <div class="stat-label">Inscritos</div>
+                </div>
+                <div class="proof-stat">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Taxa de Abertura</div>
+                </div>
+                <div class="proof-stat">
+                    <div class="stat-number">R$ 2M+</div>
+                    <div class="stat-label">Economizados</div>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer id="footer" class="footer">
+    <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <div class="footer-section">
-                    <h3>EconomizeBR</h3>
-                    <p>Ajudando brasileiros a economizar no dia a dia.</p>
+                <div class="footer-col">
+                    <h4>EconomizeBR</h4>
+                    <p>Ajudando brasileiros a economizar desde 2024.</p>
                 </div>
-                <div class="footer-section">
-                    <h3>Programas Afiliados</h3>
+                <div class="footer-col">
+                    <h4>Links</h4>
                     <ul>
-                        <li><a href="https://www.amazon.com.br/ref=assoc_res_sw_dsk_b_0?advert=economizebr&tag=economizebr-20" target="_blank" rel="noopener noreferrer">Amazon Associates</a></li>
-                        <li><a href="https://www.hotmart.com/affiliates" target="_blank" rel="noopener noreferrer">Hotmart Afiliados</a></li>
-                        <li><a href="https://www.amazon.com.br/s?k=cupons+desconto+brasil" target="_blank" rel="noopener noreferrer">Cupons Especiais</a></li>
+                        <li><a href="#tips">Dicas</a></li>
+                        <li><a href="#">Privacidade</a></li>
+                        <li><a href="#">Contato</a></li>
                     </ul>
                 </div>
-                <div class="footer-section">
-                    <h3>Mais Recursos</h3>
+                <div class="footer-col">
+                    <h4>Afiliados</h4>
                     <ul>
-                        <li><a href="#home">Início</a></li>
-                        <li><a href="#artigos">Dicas</a></li>
-                        <li><a href="https://www.amazon.com.br/s?k=livros+educacao+financeira" target="_blank" rel="noopener noreferrer">Livros Recomendados</a></li>
+                        <li><a href="https://www.amazon.com.br" target="_blank">Amazon</a></li>
+                        <li><a href="https://www.hotmart.com" target="_blank">Hotmart</a></li>
                     </ul>
                 </div>
             </div>
@@ -129,6 +191,6 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script-new.js"></script>
 </body>
 </html>

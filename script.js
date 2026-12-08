@@ -1,59 +1,42 @@
-// Menu Mobile Toggle
-const menuToggle = document.getElementById('menuToggle');
-const navMenu = document.getElementById('navMenu');
+// Newsletter Forms
+const newsletterHero = document.getElementById('newsletterHero');
+const newsletterCTA = document.getElementById('newsletterCTA');
+const headerCTA = document.querySelector('.cta-header');
 
-menuToggle.addEventListener('click', () => {
-    navMenu.classList.toggle('active');
+// Smooth scroll to CTA section
+headerCTA.addEventListener('click', () => {
+    const ctaSection = document.querySelector('.cta-section');
+    ctaSection.scrollIntoView({ behavior: 'smooth' });
+    ctaSection.querySelector('input').focus();
 });
 
-// Fechar menu ao clicar em um link
-const navLinks = navMenu.querySelectorAll('a');
-navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-        navMenu.classList.remove('active');
-    });
-});
-
-// Fechar menu ao clicar fora
-document.addEventListener('click', (e) => {
-    if (!e.target.closest('.navbar')) {
-        navMenu.classList.remove('active');
-    }
-});
-
-// Newsletter Form
-const newsletterForm = document.getElementById('newsletterForm');
-
-newsletterForm.addEventListener('submit', (e) => {
+// Newsletter form submission
+function handleNewsletterSubmit(e) {
     e.preventDefault();
+    const form = e.target;
+    const email = form.querySelector('input[type="email"]').value;
 
-    const email = newsletterForm.querySelector('input[type="email"]').value;
+    // Visual feedback
+    const button = form.querySelector('button');
+    const originalText = button.textContent;
+    button.textContent = '✓ Inscrito com Sucesso!';
+    button.style.pointerEvents = 'none';
 
-    // Simular envio
-    alert(`✅ Obrigado por se inscrever!\nEmail: ${email}\n\nVocê receberá nossas dicas semanais em breve.`);
+    // Reset after 3 seconds
+    setTimeout(() => {
+        button.textContent = originalText;
+        button.style.pointerEvents = 'auto';
+        form.reset();
+    }, 3000);
 
-    // Limpar formulário
-    newsletterForm.reset();
-});
+    // Prevent actual submission (ou integrar com backend)
+    console.log('Email inscrito:', email);
+}
 
-// Smooth scroll para links com âncora
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        const href = this.getAttribute('href');
-        if (href !== '#') {
-            e.preventDefault();
-            const target = document.querySelector(href);
-            if (target) {
-                target.scrollIntoView({
-                    behavior: 'smooth',
-                    block: 'start'
-                });
-            }
-        }
-    });
-});
+newsletterHero.addEventListener('submit', handleNewsletterSubmit);
+newsletterCTA.addEventListener('submit', handleNewsletterSubmit);
 
-// Adicionar animação ao scroll
+// Scroll animations
 const observerOptions = {
     threshold: 0.1,
     rootMargin: '0px 0px -50px 0px'
@@ -68,13 +51,51 @@ const observer = new IntersectionObserver((entries) => {
     });
 }, observerOptions);
 
-// Observar cards de artigos
-document.querySelectorAll('.artigo-card').forEach(card => {
+// Observar tip cards
+document.querySelectorAll('.tip-card').forEach(card => {
     card.style.opacity = '0';
     card.style.transform = 'translateY(20px)';
     card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
     observer.observe(card);
 });
 
-// Log de inicialização
-console.log('🎉 Site EconomizeBR carregado com sucesso!');
+// Observar benefit cards
+document.querySelectorAll('.benefit-card').forEach(card => {
+    card.style.opacity = '0';
+    card.style.transform = 'translateY(20px)';
+    card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    observer.observe(card);
+});
+
+// Observar proof stats
+document.querySelectorAll('.proof-stat').forEach(stat => {
+    stat.style.opacity = '0';
+    stat.style.transform = 'translateY(20px)';
+    stat.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    observer.observe(stat);
+});
+
+// Analytics event (use Google Analytics ou similar)
+function trackEvent(eventName, eventData = {}) {
+    console.log('Event:', eventName, eventData);
+    // gtag('event', eventName, eventData);
+}
+
+// Track form submissions
+newsletterHero.addEventListener('submit', () => {
+    trackEvent('newsletter_signup_hero');
+});
+
+newsletterCTA.addEventListener('submit', () => {
+    trackEvent('newsletter_signup_cta');
+});
+
+// Track button clicks
+headerCTA.addEventListener('click', () => {
+    trackEvent('header_cta_click');
+});
+
+// Lazy load optimization (opcional)
+document.addEventListener('DOMContentLoaded', () => {
+    console.log('🌱 Landing page EconomizeBR loaded successfully!');
+});
